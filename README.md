@@ -13,7 +13,7 @@ executes. Invalid SQL loops back to the model with the exact error, up to 3 atte
 | **Live app** | **[sql-agent-theta.vercel.app](https://sql-agent-theta.vercel.app)** — no sign-in needed. The backend is on Render's free tier and may take ~1 minute to wake up on the first request. |
 | **API docs** | [sql-agent-api-teqh.onrender.com/docs](https://sql-agent-api-teqh.onrender.com/docs) (interactive Swagger UI) |
 | **Health check** | [sql-agent-api-teqh.onrender.com/health](https://sql-agent-api-teqh.onrender.com/health) |
-| **Source code** | [github.com/nikitaranaa/sql-agent](https://github.com/nikitaranaa/sql-agent) |
+| **Source code** | [github.com/dawn-user-27/sql-agent](https://github.com/dawn-user-27/sql-agent) |
 | **Demo video** | _coming soon_ |
 | **Stack** | LangGraph · LangChain · FastAPI · sqlglot · SQLite · React + Vite + Tailwind · Docker |
 
